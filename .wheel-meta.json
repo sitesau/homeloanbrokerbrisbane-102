@@ -1,0 +1,22 @@
+{
+  "wheel_id": 111,
+  "slug": "homeloanbrokerbrisbane-102",
+  "project": "investment-property-loans-brisbane-costs-h-102",
+  "parent_t1_ref": "homeloanbrokerbrisbane-002",
+  "node_role": "feeder",
+  "money_target": "homeloanbrokerbrisbane.com.au",
+  "primary_kw": "investment property loans brisbane costs",
+  "intended_url": "https://aumedia.neocities.org/investment-property-loans-brisbane-costs-h-102/index.html",
+  "links": [
+    {
+      "target_url": "https://investment-property-loans-brisbane-h-150.onrender.com/",
+      "anchor": "investment property loans brisbane",
+      "rel": "follow"
+    },
+    {
+      "target_url": "https://investment-property-loans-brisbane-h-150.onrender.com/",
+      "anchor": "investment property loans brisbane",
+      "rel": "follow"
+    }
+  ]
+}
